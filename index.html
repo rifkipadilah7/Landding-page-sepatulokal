@@ -361,12 +361,7 @@
           </div>
 
           <!-- Atribut data-netlify="true" agar form otomatis berfungsi jika di-deploy ke Netlify -->
-          <form
-            name="contact-landing"
-            method="POST"
-            data-netlify="true"
-            class="space-y-6"
-          >
+         <form id="formPemesanan" class="space-y-6">
             <input type="hidden" name="form-name" value="contact-landing" />
 
             <div>
@@ -453,5 +448,15 @@
         </p>
       </div>
     </footer>
+    <script>
+  document.getElementById("formPemesanan")
+    .addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      alert("Simulasi pemesanan berhasil!");
+
+      this.reset();
+    });
+</script>
   </body>
 </html>
